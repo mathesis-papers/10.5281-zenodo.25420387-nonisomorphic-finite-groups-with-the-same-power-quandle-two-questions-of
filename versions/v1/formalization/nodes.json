@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:szymik-vik-2025-power-quandle-question-3-4:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "395f38b1507a73ade5277c7333c1262d6c90c6b9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/395f38b1507a73ade5277c7333c1262d6c90c6b9/D5/S3/FiniteGroups/PowerQuandle/SzymikVik.lean"
+      },
+      "lineage": "collected:szymik-vik-2025-power-quandle-question-3-4:s1",
+      "macros": {
+        "\\Gr": "\\operatorname{Gr}",
+        "\\Pq": "\\operatorname{Pq}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "szymik-vik-2025-power-quandle-question-3-4",
+      "scope": "in_scope",
+      "statement": "Let \\(p\\) be prime and \\(G\\) finite with \\(x^p=1\\) for all \\(x\\in G\\).\nFor \\(L,\\pi,Q\\) as above, the extension is commutativity preserving\nif and only if \\(\\pi\\) has a section \\(s\\) preserving the identity,\nconjugation and integer powers. In this case\n\\[\n  \\Pq(Q\\times L)\\longrightarrow\\Pq(G),\\qquad (u,z)\\longmapsto s(u)z\n\\]\nis an isomorphism.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik",
+      "toolchain": null,
+      "version": 1,
+      "work": "szymik-vik-2025-power-quandle-question-3-4"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:szymik-vik-2025-power-quandle-question-3-4:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "395f38b1507a73ade5277c7333c1262d6c90c6b9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/395f38b1507a73ade5277c7333c1262d6c90c6b9/D5/S3/FiniteGroups/PowerQuandle/SzymikVik.lean"
+      },
+      "lineage": "collected:szymik-vik-2025-power-quandle-question-3-4:s2",
+      "macros": {
+        "\\Gr": "\\operatorname{Gr}",
+        "\\Pq": "\\operatorname{Pq}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "szymik-vik-2025-power-quandle-question-3-4",
+      "scope": "in_scope",
+      "statement": "For finite groups \\(G,H\\) satisfying \\(x^p=1\\) for the same prime \\(p\\),\nthe following conditions are equivalent.\n\\begin{enumerate}\n\\item Their power quandles are isomorphic.\n\\item Their conjugacy quandles are isomorphic.\n\\item They have equal orders and there is an isomorphism\n\\(G/Z(G)\\cong H/Z(H)\\) preserving in both directions the relation\nof having commuting representatives.\n\\end{enumerate}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik",
+      "toolchain": null,
+      "version": 1,
+      "work": "szymik-vik-2025-power-quandle-question-3-4"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:szymik-vik-2025-power-quandle-question-3-4:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "395f38b1507a73ade5277c7333c1262d6c90c6b9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/395f38b1507a73ade5277c7333c1262d6c90c6b9/D5/S3/FiniteGroups/PowerQuandle/SzymikVik.lean"
+      },
+      "lineage": "collected:szymik-vik-2025-power-quandle-question-3-4:s3",
+      "macros": {
+        "\\Gr": "\\operatorname{Gr}",
+        "\\Pq": "\\operatorname{Pq}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "szymik-vik-2025-power-quandle-question-3-4",
+      "scope": "in_scope",
+      "statement": "In Theorem~\\ref{split}, assume commutativity is preserved and\n\\(L\\cap G'\\ne1\\). Then \\(G\\) and \\(Q\\times L\\) are nonisomorphic.\nNeither \\(Q\\) nor \\(Q\\times L\\) is pq-generated.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik",
+      "toolchain": null,
+      "version": 1,
+      "work": "szymik-vik-2025-power-quandle-question-3-4"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:szymik-vik-2025-power-quandle-question-3-4:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "395f38b1507a73ade5277c7333c1262d6c90c6b9",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/395f38b1507a73ade5277c7333c1262d6c90c6b9/D5/S3/FiniteGroups/PowerQuandle/SzymikVik.lean"
+      },
+      "lineage": "collected:szymik-vik-2025-power-quandle-question-3-4:s4",
+      "macros": {
+        "\\Gr": "\\operatorname{Gr}",
+        "\\Pq": "\\operatorname{Pq}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "szymik-vik-2025-power-quandle-question-3-4",
+      "scope": "in_scope",
+      "statement": "For each odd prime \\(p\\), \\(G_B\\) and \\(H\\) are nonisomorphic\ngroups of order \\(p^8\\), exponent \\(p\\) and class two with\nisomorphic power quandles. Both \\(H\\) and its direct factor\n\\(G_{qB}\\) of order \\(p^7\\) fail to be pq-generated.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik",
+      "toolchain": null,
+      "version": 1,
+      "work": "szymik-vik-2025-power-quandle-question-3-4"
+    }
+  ]
+}

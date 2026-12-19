@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68172,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "0977471dec8df47ae4c5aeecb8593df6a44d55240e5ad697488b4be3d2710606",
+      "sha256": "0977471dec8df47ae4c5aeecb8593df6a44d55240e5ad697488b4be3d2710606"
+    },
+    "source": {
+      "bytes": 6188,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2e3fe56cee6fcafd98183298c2acb9fd5b3f1d303b7290910a6e5f2d4b637c39",
+      "sha256": "2e3fe56cee6fcafd98183298c2acb9fd5b3f1d303b7290910a6e5f2d4b637c39"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Szymik and Vik’s Question 3.4 (arXiv:2111.08998v2, p. 8) affirmatively by splitting central extensions as power quandles. For finite groups of a fixed prime exponent, isomorphism of conjugacy quandles implies isomorphism of power quandles. For every odd prime p we obtain nonisomorphic groups of order p^8 with the same power quandle and a group of order p^7 answering Question 5.6 (p. 13) negatively.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "395f38b1507a73ade5277c7333c1262d6c90c6b9",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/395f38b1507a73ade5277c7333c1262d6c90c6b9/D5/S3/FiniteGroups/PowerQuandle/SzymikVik.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68172,
+      "sha256": "0977471dec8df47ae4c5aeecb8593df6a44d55240e5ad697488b4be3d2710606",
+      "url": "/api/v1/collected-papers/szymik-vik-2025-power-quandle-question-3-4/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T14:44:36.885579096Z",
+    "record": "szymik-vik-2025-power-quandle-question-3-4",
+    "repository_name": "10.5281-zenodo.25420387-nonisomorphic-finite-groups-with-the-same-power-quandle-two-questions-of",
+    "source": {
+      "bytes": 6188,
+      "sha256": "2e3fe56cee6fcafd98183298c2acb9fd5b3f1d303b7290910a6e5f2d4b637c39",
+      "url": "/api/v1/collected-papers/szymik-vik-2025-power-quandle-question-3-4/files/source?version=1"
+    },
+    "title": "Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T14:44:36.885579096Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "szymik-vik-2025-power-quandle-question-3-4"
+  }
+}
