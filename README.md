@@ -5,13 +5,15 @@
 We answer Szymik and Vik’s Question 3.4 (arXiv:2111.08998v2, p. 8) affirmatively by splitting central extensions as power quandles. For finite groups of a fixed prime exponent, isomorphism of conjugacy quandles implies isomorphism of power quandles. For every odd prime p we obtain nonisomorphic groups of order p^8 with the same power quandle and a group of order p^7 answering Question 5.6 (p. 13) negatively.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25420388](https://doi.org/10.5281/zenodo.25420388)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25420387](https://doi.org/10.5281/zenodo.25420387)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [szymik-vik-2025-power-quandle-question-3-4](https://mathesis-omega-research.apps.chrono-ai.fun/papers/szymik-vik-2025-power-quandle-question-3-4?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/szymik-vik-2025-power-quandle-question-3-4?version=1
+Haobo Ma, Wenlin Zhang (2026). Nonisomorphic finite groups with the same power quandle: two questions of Szymik and Vik. Mathesis, version 1. https://doi.org/10.5281/zenodo.25420388
 
 ## Statement progress
 
